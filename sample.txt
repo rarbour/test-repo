@@ -1,1 +1,1 @@
-Ajouter une nouvelle ligne au fichier principal 
+Ajout d'une nouvelle ligne
